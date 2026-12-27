@@ -1,21 +1,35 @@
 # 拂菻 Feelin 文章存档
 
-拂菻（ [https://feelindog.cn](https://feelindog.cn) ）已发布文章的 Markdown 存档，每日凌晨 3 点（UTC+8）自动同步。
+拂菻（https://feelindog.cn）已发布文章的 Markdown 存档，每日凌晨 3 点（UTC+8）自动同步。
 
-共 145 篇。
+共 159 篇。
 
 
 ## 2026-12
 
+- 2026-12-27 [财新：黑客借AI攻击50多家第三方支付机构银企直连端口，一家企业被盗划大几百万元](2026/12/ai-hackers-attack-china-payment-institutions-erp-2026.md) · [原文](https://feelindog.cn/news/ai-hackers-attack-china-payment-institutions-erp-2026)
 - 2026-12-27 [芬兰击落疑似俄 Kh-101 巡航导弹，数小时后再报俄军机侵犯领空](2026/12/finland-shoots-down-suspected-russian-kh101-missile-2026.md) · [原文](https://feelindog.cn/news/finland-shoots-down-suspected-russian-kh101-missile-2026)
+- 2026-12-27 [特斯拉FSD v15.2向早期用户推送：可用Grok语音启动自驾、改路线与调速度](2026/12/tesla-fsd-v15-2-grok-voice-controls-early-access-2026.md) · [原文](https://feelindog.cn/news/tesla-fsd-v15-2-grok-voice-controls-early-access-2026)
+- 2026-12-27 [比亚迪天神之眼C城市领航开启推送：300万用户终身免费，仍属L2辅助驾驶](2026/12/byd-gods-eye-c-city-pilot-ota-3-million-users-2026.md) · [原文](https://feelindog.cn/news/byd-gods-eye-c-city-pilot-ota-3-million-users-2026)
+- 2026-12-27 [李在明称韩国已启动核动力潜艇建造程序：预算与详细设计先行，燃料仍待与美国谈](2026/12/south-korea-begins-nuclear-powered-submarine-process-2026.md) · [原文](https://feelindog.cn/news/south-korea-begins-nuclear-powered-submarine-process-2026)
 - 2026-12-27 [把 macOS 装进 8.8 英寸安卓平板：原生移植完成了什么，又没有完成什么](2026/12/oppo-pad-mini-macos-native-port-analysis.md) · [原文](https://feelindog.cn/news/oppo-pad-mini-macos-native-port-analysis)
 - 2026-12-27 [把 GitHub 刷成小红书：小Git书与开源发现的本地化转向](2026/12/xiaogit-github-discovery-feed-local-recommendation.md) · [原文](https://feelindog.cn/news/xiaogit-github-discovery-feed-local-recommendation)
+- 2026-12-27 [我这儿明明看得到，怎么发给爸妈就没照片了？](2026/12/handoff-check-stale-photo.md) · [原文](https://feelindog.cn/news/handoff-check-stale-photo)
 - 2026-12-27 [我国日均词元调用量超 1200 万亿，近半年增长一倍多](2026/12/china-daily-token-calls-1200-trillion-2026.md) · [原文](https://feelindog.cn/news/china-daily-token-calls-1200-trillion-2026)
+- 2026-12-27 [徐圩核能供热发电厂2号机组核岛开建：三台机组同年启动，建成后年供工业蒸汽3250万吨](2026/12/xuwei-nuclear-heating-plant-unit-2-construction-2026.md) · [原文](https://feelindog.cn/news/xuwei-nuclear-heating-plant-unit-2-construction-2026)
 - 2026-12-27 [开放不是单行道：MITNC、买书毁书与被关在门外的人](2026/12/mitnc-no-capture-anthropic-books-china-access-perspective.md) · [原文](https://feelindog.cn/news/mitnc-no-capture-anthropic-books-china-access-perspective)
 - 2026-12-27 [尼日利亚两天两起圣诞食物分发踩踏，至少 39 人死亡](2026/12/nigeria-christmas-food-distribution-stampedes-39-dead-2026.md) · [原文](https://feelindog.cn/news/nigeria-christmas-food-distribution-stampedes-39-dead-2026)
+- 2026-12-27 [商务部完成对美两起贸易壁垒调查：结论已得出，将适时公布](2026/12/china-completes-two-us-trade-barrier-probes-2026.md) · [原文](https://feelindog.cn/news/china-completes-two-us-trade-barrier-probes-2026)
 - 2026-12-27 [博科圣地袭击乍得巡逻队致 56 名士兵死亡，总统称袭击者已逃回尼日尔](2026/12/boko-haram-attack-kills-56-chadian-soldiers-2026.md) · [原文](https://feelindog.cn/news/boko-haram-attack-kills-56-chadian-soldiers-2026)
+- 2026-12-27 [华尔街日报调查：朝鲜黑客用美国AI工具盗走逾4亿美元加密货币](2026/12/north-korea-facestealer-ai-crypto-theft-400m-2026.md) · [原文](https://feelindog.cn/news/north-korea-facestealer-ai-crypto-theft-400m-2026)
+- 2026-12-27 [前11月规上工业企业利润增长14.8%：电子行业利润翻倍，11月单月增速放缓至4.9%](2026/12/china-industrial-profits-jan-nov-2026-electronics-doubled.md) · [原文](https://feelindog.cn/news/china-industrial-profits-jan-nov-2026-electronics-doubled)
+- 2026-12-27 [优必选工业人形机器人累计下线突破5000台：从第1000台到第5000台用了一年](2026/12/ubtech-industrial-humanoid-robots-5000th-unit-2026.md) · [原文](https://feelindog.cn/news/ubtech-industrial-humanoid-robots-5000th-unit-2026)
 - 2026-12-27 [以军称在贝鲁特附近击毙真主党参谋长，贝鲁特机场周日上午停飞](2026/12/israel-strike-hezbollah-chief-of-staff-beirut-airport-2026.md) · [原文](https://feelindog.cn/news/israel-strike-hezbollah-chief-of-staff-beirut-airport-2026)
 - 2026-12-27 [中国公布 2027 年 8 次航天飞行任务：嫦娥七号、揽月一号与梦舟一号同年首飞](2026/12/china-eight-spaceflight-missions-2027-change7-lanyue-2026.md) · [原文](https://feelindog.cn/news/china-eight-spaceflight-missions-2027-change7-lanyue-2026)
+- 2026-12-27 [SK海力士完成HBM4E研发并提前量产：8层32GB，单引脚超16Gbps](2026/12/sk-hynix-hbm4e-mass-production-8-high-32gb-2026.md) · [原文](https://feelindog.cn/news/sk-hynix-hbm4e-mass-production-8-high-32gb-2026)
+- 2026-12-27 [OpenAI称已证明BSD猜想完整公式：2478页手稿上线，尚无独立验证](2026/12/openai-claims-full-bsd-conjecture-proof-2026.md) · [原文](https://feelindog.cn/news/openai-claims-full-bsd-conjecture-proof-2026)
+- 2026-12-27 [Antigravity开放一键部署全栈应用到Google Cloud：远程智能体直达Cloud Run](2026/12/google-antigravity-apps-deploy-cloud-run-remote-agents-2026.md) · [原文](https://feelindog.cn/news/google-antigravity-apps-deploy-cloud-run-remote-agents-2026)
+- 2026-12-27 [2026全球经济回望：日本、美国、欧洲、中国，四种不同的贵](2026/12/global-economy-2026-growth-got-more-expensive-analysis.md) · [原文](https://feelindog.cn/news/global-economy-2026-growth-got-more-expensive-analysis)
 - 2026-12-26 [蚂蚁百灵开源 Ling-3.3-flash：同等规模下智能指数升至 41](2026/12/ant-ling-3-3-flash-open-source-2026.md) · [原文](https://feelindog.cn/news/ant-ling-3-3-flash-open-source-2026)
 - 2026-12-26 [荷兰法院裁定 Meta 立即停售 AI 智能眼镜，并禁止以荷兰居民录音训练 AI](2026/12/dutch-court-meta-smart-glasses-ban-2026.md) · [原文](https://feelindog.cn/news/dutch-court-meta-smart-glasses-ban-2026)
 - 2026-12-26 [美军舰现身古巴近海，特朗普称数周内决定是否采取军事行动](2026/12/us-warship-off-cuba-trump-decision-2026.md) · [原文](https://feelindog.cn/news/us-warship-off-cuba-trump-decision-2026)
