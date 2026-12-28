@@ -2,11 +2,14 @@
 
 拂菻（https://feelindog.cn）已发布文章的 Markdown 存档，每日凌晨 3 点（UTC+8）自动同步。
 
-共 159 篇。
+共 162 篇。
 
 
 ## 2026-12
 
+- 2026-12-28 [泽连斯基称乌克兰首次全用国产导弹打击俄境内目标，目标为导弹部件工厂](2026/12/ukraine-first-all-domestic-missile-strike-russia-2026.md) · [原文](https://feelindog.cn/news/ukraine-first-all-domestic-missile-strike-russia-2026)
+- 2026-12-28 [塞尔维亚学生运动候选人萨伊契奇宣称赢得总统选举，初步得票率86.6%](2026/12/serbia-student-backed-saicic-wins-presidential-election-2026.md) · [原文](https://feelindog.cn/news/serbia-student-backed-saicic-wins-presidential-election-2026)
+- 2026-12-28 [哈西娜计划今日经陆路口岸回国：西孟加拉邦承诺护送至边境，达卡称入境即逮捕](2026/12/sheikh-hasina-planned-return-bangladesh-border-arrest-2026.md) · [原文](https://feelindog.cn/news/sheikh-hasina-planned-return-bangladesh-border-arrest-2026)
 - 2026-12-27 [财新：黑客借AI攻击50多家第三方支付机构银企直连端口，一家企业被盗划大几百万元](2026/12/ai-hackers-attack-china-payment-institutions-erp-2026.md) · [原文](https://feelindog.cn/news/ai-hackers-attack-china-payment-institutions-erp-2026)
 - 2026-12-27 [芬兰击落疑似俄 Kh-101 巡航导弹，数小时后再报俄军机侵犯领空](2026/12/finland-shoots-down-suspected-russian-kh101-missile-2026.md) · [原文](https://feelindog.cn/news/finland-shoots-down-suspected-russian-kh101-missile-2026)
 - 2026-12-27 [特斯拉FSD v15.2向早期用户推送：可用Grok语音启动自驾、改路线与调速度](2026/12/tesla-fsd-v15-2-grok-voice-controls-early-access-2026.md) · [原文](https://feelindog.cn/news/tesla-fsd-v15-2-grok-voice-controls-early-access-2026)
