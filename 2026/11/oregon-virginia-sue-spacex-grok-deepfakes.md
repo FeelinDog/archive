@@ -2,7 +2,7 @@
 title: "俄勒冈与弗吉尼亚两州起诉SpaceX，指控Grok深度伪造"
 description: "俄勒冈州与弗吉尼亚州就Grok Imagine生成性化深度伪造内容起诉SpaceX，指控其违反消费者保护法、虚假宣传安全性。本文梳理指控内容、事件脉络、X回应及AI监管背景。"
 date: 2026-11-25T12:47:43.348Z
-updated: 2026-12-09T06:21:44.890Z
+updated: 2026-12-28T02:58:50.395Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "AI"

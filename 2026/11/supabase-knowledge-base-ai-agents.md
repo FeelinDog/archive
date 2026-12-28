@@ -2,7 +2,7 @@
 title: "Supabase上线知识库，面向AI编程时代"
 description: "Supabase推出Knowledge Base（/kb），填补应用型知识空白，提供Markdown版本、集成llms.txt并开放AI爬虫抓取，且完全开源支持社区共建。本文解析其内容构成与面向AI Agent的设计，探讨技术文档从人类手册向机器语料转变的行业趋势。"
 date: 2026-11-27T05:02:50.212Z
-updated: 2026-12-09T06:21:31.528Z
+updated: 2026-12-28T02:59:01.819Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "技术"

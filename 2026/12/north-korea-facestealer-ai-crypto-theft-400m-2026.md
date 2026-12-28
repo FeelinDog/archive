@@ -2,7 +2,7 @@
 title: "华尔街日报调查：朝鲜黑客用美国AI工具盗走逾4亿美元加密货币"
 description: "华尔街日报调查：FBI代号FaceStealer的朝鲜黑客行动用ChatGPT、Gemini、Claude、Grok盗走逾4亿美元加密货币，涉及1400余名受害者。"
 date: 2026-12-27T12:01:00.541Z
-updated: 2026-12-27T12:01:01.020Z
+updated: 2026-12-28T02:58:34.560Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "AI"

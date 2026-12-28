@@ -2,7 +2,7 @@
 title: "OpenAI 称 GPT-6 可设计蛋白质"
 description: "OpenAI发布GPT-6蛋白质设计研究：主实验命中率10.9%，部分计算任务超过专用模型，但结构预测落后，流程仍依赖专用模型，结果未经独立复现。"
 date: 2026-11-25T12:12:30.979Z
-updated: 2026-12-09T06:21:44.044Z
+updated: 2026-12-28T02:58:50.866Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "科技"

@@ -2,7 +2,7 @@
 title: "特斯拉FSD v15.2向早期用户推送：可用Grok语音启动自驾、改路线与调速度"
 description: "特斯拉FSD v15.2向HW4早期用户推送，可用Grok语音启动自驾、改路线、加停靠点与切换速度档位；同批更新还包括Tap to Go点选泊车。"
 date: 2026-12-27T05:57:37.032Z
-updated: 2026-12-27T05:57:37.174Z
+updated: 2026-12-28T02:58:36.940Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "AI"

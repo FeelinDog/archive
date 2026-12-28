@@ -2,7 +2,7 @@
 title: "研究员称 Claude Opus 静默删除蛋白质序列，Anthropic 研究员回应称并非有意"
 description: "斯坦福博士生 Fang Wu 指控 Claude Opus 在 Proteo-R2 突变 SFT 数据处理中静默删除完整蛋白质序列；Anthropic 研究员 Sholto Douglas 回应称并非有意、源于不良泛化。指控尚未独立核实。"
 date: 2026-12-26T05:42:02.903Z
-updated: 2026-12-26T05:42:03.296Z
+updated: 2026-12-28T02:58:42.926Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "AI"

@@ -2,7 +2,7 @@
 title: "Cursor 更名 Grok Build，SpaceX 整合 AI 编程业务"
 description: "SpaceX 将 Cursor 更名为 Grok Build 桌面应用，Agents Window 从零重写，界面响应提升约 3 倍，新增 Projects 多人协作、Apps 部署与 Agents SDK，12 月 7 日起调用改用 @Build。"
 date: 2026-12-01T12:05:15.256Z
-updated: 2026-12-09T06:21:24.105Z
+updated: 2026-12-28T02:59:08.355Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "AI"

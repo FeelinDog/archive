@@ -2,7 +2,7 @@
 title: "OpenSRE 自动排查 CI 故障的开源 AI 代理"
 description: "介绍开源项目 OpenSRE：一款面向 CI/CD 可靠性的 AI 代理，能自动读取 CI 日志、分析故障根因并推送修复 PR，支持 GitHub、GitLab、Grafana、Datadog 等 60+ 工具集成，提供交互式 Shell、Headless CLI 与 Python API 三种使用方式。"
 date: 2026-11-26T07:30:04.475Z
-updated: 2026-12-09T06:21:44.637Z
+updated: 2026-12-28T02:58:50.634Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "GitHub优质项目"

@@ -2,7 +2,7 @@
 title: "Chimera：用物理公式在浏览器里造嗓子"
 description: "Chimera 是一款开源实时人声合成器，完全基于物理公式模拟人类发声器官，不使用录音采样或 AI 黑盒。支持可视化拖拽调音、多语言歌唱、B-Box 与动物叫声，提供 Web 端和 VST3/AU/CLAP 插件，Rust 核心编译为 Wasm 实现低延迟。"
 date: 2026-11-27T10:12:40.544Z
-updated: 2026-12-09T06:21:37.874Z
+updated: 2026-12-28T02:58:56.211Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "GitHub优质项目"

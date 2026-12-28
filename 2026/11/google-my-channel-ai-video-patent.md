@@ -2,7 +2,7 @@
 title: "Google 申请个性化 AI 电视频道专利"
 description: "Google 提交的 My Channel 专利申请公开，拟用观看历史、个人数据与声音影像生成定制视频并嵌入定向广告。专利曾遭驳回，落地仍面临隐私与内容生态争议。"
 date: 2026-11-26T03:06:17.394Z
-updated: 2026-12-09T06:21:40.770Z
+updated: 2026-12-28T02:58:53.776Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "科技"

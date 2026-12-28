@@ -2,7 +2,7 @@
 title: "阶跃星辰发布 Step 5 旗舰模型"
 description: "阶跃星辰发布旗舰模型 Step 5，600B 总参、27B 激活稀疏 MoE，1M 上下文，支持文本图像视频输入，AA 智能指数 40 分，单任务输出 token 减少 53%，官方确认 HungerG 为其早期版本，开放权重即将发布。"
 date: 2026-12-01T11:45:18.202Z
-updated: 2026-12-09T06:21:24.787Z
+updated: 2026-12-28T02:59:07.635Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "AI"

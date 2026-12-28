@@ -2,7 +2,7 @@
 title: "开放不是单行道：MITNC、买书毁书与被关在门外的人"
 description: "结合 MITNC 许可证、Anthropic 买书毁书的 Project Panama、盗版书和解与中国相关账号封禁，讨论公共知识摄入与模型能力分配之间的不对称，以及作者为何开始用许可证要求互惠。"
 date: 2026-12-27T04:13:41.735Z
-updated: 2026-12-27T04:13:42.511Z
+updated: 2026-12-28T02:58:37.530Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "观点"

@@ -2,7 +2,7 @@
 title: "代码生成变便宜之后：读 JetBrains《2026 开发者生态系统现状》"
 description: "深度解读 JetBrains《2026 开发者生态系统现状》：AI 智能体参与六成任务、Python 登顶、TypeScript 领跑潜力、PostgreSQL 拉开身位，以及就业寒意与职业信心并存背后的结构变化。"
 date: 2026-12-26T10:00:47.039Z
-updated: 2026-12-26T11:00:53.865Z
+updated: 2026-12-28T02:58:41.203Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "观点"

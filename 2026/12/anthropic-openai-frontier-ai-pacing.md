@@ -2,7 +2,7 @@
 title: "Anthropic 与 OpenAI 同日呼吁为前沿 AI 定速"
 description: "Anthropic 与 OpenAI 同日发文呼吁放缓前沿 AI 发展。Anthropic 主张立法定速、设 60 至 90 天递归自我改进等待期并推迟新模型预训练；OpenAI 提出超级智能动态上限与能力门槛证明，但缺少执行机制。文章梳理两家方案差异、事故背景与行业质疑。"
 date: 2026-12-01T12:15:42.437Z
-updated: 2026-12-09T06:21:23.730Z
+updated: 2026-12-28T02:59:08.600Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "观点"

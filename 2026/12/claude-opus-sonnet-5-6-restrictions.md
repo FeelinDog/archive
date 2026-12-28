@@ -2,7 +2,7 @@
 title: "Claude Opus 5.6 与 Sonnet 5.6：最强模型，也最受限"
 description: "Claude Opus 5.6 在 Artificial Analysis 智能指数登顶，价格不变而每任务成本大降；但 Anthropic 同步部署分类器，拦截生物学、密码学与预训练研究请求并回退旧模型，引发“抽梯子”与误伤争议。"
 date: 2026-12-23T05:40:53.040Z
-updated: 2026-12-23T05:40:54.358Z
+updated: 2026-12-28T02:58:45.756Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "AI"

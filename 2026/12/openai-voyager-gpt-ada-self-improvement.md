@@ -2,7 +2,7 @@
 title: "OpenAI Voyager：AI 开始改进运行自己的硬件"
 description: "OpenAI Voyager 计划向选定伙伴开放 GPT-Ada，展示芯片设计、内核优化与开源 JS 引擎 jillclimb 等能力。本文分析其工程证据、仿真与现实的差距，并对比 Anthropic 同日发布的 Opus 5.6 及两种“刹车”机制背后的治理不对称。"
 date: 2026-12-23T05:48:58.249Z
-updated: 2026-12-23T05:48:58.728Z
+updated: 2026-12-28T02:58:45.481Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "AI"

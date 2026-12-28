@@ -2,7 +2,7 @@
 title: "拂菻 Feelin 域名迁移说明：zyhorg.ac.cn 切换至 feelindog.cn"
 description: "拂菻（Feelin）主域名从 zyhorg.ac.cn 迁移至 feelindog.cn，新域名源自“拂菻狗”典故，更短更好记。旧链接保留 301 永久跳转，收藏夹、搜索引擎收录与 RSS 订阅不受影响，联系邮箱和内容栏目均无变化。"
 date: 2026-11-29T13:13:57.656Z
-updated: 2026-12-09T06:21:30.633Z
+updated: 2026-12-28T02:59:02.440Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "新闻"

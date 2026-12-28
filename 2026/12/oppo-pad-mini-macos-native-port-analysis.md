@@ -2,7 +2,7 @@
 title: "把 macOS 装进 8.8 英寸安卓平板：原生移植完成了什么，又没有完成什么"
 description: "解析 GuangYiDing 将 macOS 27.3 移植到 OPPO Pad Mini 的实现方式：UniXNU 引导、重建 XNU 内核、Adreno Metal、触控与双系统，以及解锁、授权和稳定性风险。"
 date: 2026-12-27T03:55:30.484Z
-updated: 2026-12-27T03:55:31.145Z
+updated: 2026-12-28T02:58:38.438Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "GitHub优质项目"

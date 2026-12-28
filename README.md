@@ -2,11 +2,20 @@
 
 [拂菻 Feelin](https://feelindog.cn) 已发布文章的 Markdown 存档，每日凌晨 3 点（UTC+8）自动同步。
 
-共 162 篇。
+共 171 篇。
 
 
 ## 2026-12
 
+- 2026-12-28 [54年之后调低等级：古巴与特立尼达和多巴哥关系小史](2026/12/cuba-trinidad-tobago-54-years-downgrade-2026.md) · [原文](https://feelindog.cn/news/cuba-trinidad-tobago-54-years-downgrade-2026)
+- 2026-12-28 [美方据报致信伊朗提议直接谈判，德黑兰尚未回应；霍尔木兹海峡四艘油轮触雷起火](2026/12/us-proposes-direct-talks-iran-hormuz-tankers-2026.md) · [原文](https://feelindog.cn/news/us-proposes-direct-talks-iran-hormuz-tankers-2026)
+- 2026-12-28 [新加坡起诉Megaspeed：涉嫌共谋非法转移576台含英伟达芯片服务器，涉案约1.62亿美元](2026/12/singapore-charges-megaspeed-nvidia-servers-2026.md) · [原文](https://feelindog.cn/news/singapore-charges-megaspeed-nvidia-servers-2026)
+- 2026-12-28 [特朗普称美军精确打击哈瓦那港海军造船厂，摧毁古巴进攻性无人机与导弹计划](2026/12/us-strike-havana-naval-shipyard-cuba-2026.md) · [原文](https://feelindog.cn/news/us-strike-havana-naval-shipyard-cuba-2026)
+- 2026-12-28 [喀麦隆演唱会入场踩踏致21人死亡、31人受伤，主办方已被逮捕](2026/12/cameroon-tiakola-concert-crush-21-dead-organisers-arrested-2026.md) · [原文](https://feelindog.cn/news/cameroon-tiakola-concert-crush-21-dead-organisers-arrested-2026)
+- 2026-12-28 [特朗普拒绝签署芯片出口管制法案，但不否决：法案将于1月1日无签名成为法律](2026/12/trump-refuses-sign-chip-export-controls-law-jan1-2026.md) · [原文](https://feelindog.cn/news/trump-refuses-sign-chip-export-controls-law-jan1-2026)
+- 2026-12-28 [人工智能法草案提请全国人大常委会初次审议：6章81条，分级分类治理、关键AI特别规定](2026/12/china-draft-ai-law-first-reading-npc-2026.md) · [原文](https://feelindog.cn/news/china-draft-ai-law-first-reading-npc-2026)
+- 2026-12-28 [Google为Gemini上线密码分析防护：禁止削弱广泛使用的密码学，Carbon与Neon先行](2026/12/google-gemini-cryptanalysis-safeguards-carbon-neon-2026.md) · [原文](https://feelindog.cn/news/google-gemini-cryptanalysis-safeguards-carbon-neon-2026)
+- 2026-12-28 [「精英不必是人类」：一条删帖逼问Claude宪法的空白处](2026/12/claude-constitution-elite-need-not-be-human-graczyk-2026.md) · [原文](https://feelindog.cn/news/claude-constitution-elite-need-not-be-human-graczyk-2026)
 - 2026-12-28 [哈西娜计划今日经陆路口岸回国：西孟加拉邦承诺护送至边境，达卡称入境即逮捕](2026/12/sheikh-hasina-planned-return-bangladesh-border-arrest-2026.md) · [原文](https://feelindog.cn/news/sheikh-hasina-planned-return-bangladesh-border-arrest-2026)
 - 2026-12-28 [塞尔维亚学生运动候选人萨伊契奇宣称赢得总统选举，初步得票率86.6%](2026/12/serbia-student-backed-saicic-wins-presidential-election-2026.md) · [原文](https://feelindog.cn/news/serbia-student-backed-saicic-wins-presidential-election-2026)
 - 2026-12-28 [泽连斯基称乌克兰首次全用国产导弹打击俄境内目标，目标为导弹部件工厂](2026/12/ukraine-first-all-domestic-missile-strike-russia-2026.md) · [原文](https://feelindog.cn/news/ukraine-first-all-domestic-missile-strike-russia-2026)

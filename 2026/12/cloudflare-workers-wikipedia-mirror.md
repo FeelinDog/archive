@@ -2,7 +2,7 @@
 title: "基于 Cloudflare Workers 的维基百科镜像实现"
 description: "介绍基于 Cloudflare Workers 的维基百科镜像服务实现，涵盖反向代理、HTMLRewriter 流式改写、桌面与移动视图适配、分层缓存、D1 邀请码注册、PBKDF2 密码存储、会话校验及成本控制，并总结跳转死循环与 304 误判等常见问题的解决方案。"
 date: 2026-12-09T01:20:50.566Z
-updated: 2026-12-09T06:21:16.237Z
+updated: 2026-12-28T02:59:14.323Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "技术"

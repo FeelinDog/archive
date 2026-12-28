@@ -2,7 +2,7 @@
 title: "FCC 批准 SpaceX 部署百万颗太空数据中心卫星"
 description: "FCC正式批准SpaceX部署100万颗Starmind轨道数据中心卫星，2040年前完成，引发天文学界与环保组织对光污染、轨道碎片及大气影响的质疑。"
 date: 2026-11-26T03:01:29.449Z
-updated: 2026-12-09T06:21:39.699Z
+updated: 2026-12-28T02:58:54.660Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "新闻"

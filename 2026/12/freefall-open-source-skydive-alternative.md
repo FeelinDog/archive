@@ -2,7 +2,7 @@
 title: "Freefall：macOS 开源语音与屏幕智能体"
 description: "解析开源项目 Freefall：macOS 语音与屏幕智能体，OpenAI Skydive 的开源替代品。介绍其无框交互、Python Brain 与原生 API 架构、多模型适配（OpenAI、Claude、Gemini、Ollama）、MCP Server 与安全网关，以及源码构建和 Homebrew 安装方式。"
 date: 2026-12-20T04:47:47.904Z
-updated: 2026-12-20T04:47:48.392Z
+updated: 2026-12-28T02:58:46.994Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "AI"

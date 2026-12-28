@@ -2,7 +2,7 @@
 title: "ESLint 为何不重写成 Rust：维护者的成本核算"
 description: "ESLint 创始人 Zakas 撰文解释为何不把 ESLint 重写成 Rust。本文还原其成本核算：JavaScript 性能优化路径、插件生态兼容边界、无全职维护者的团队与财务现实，并对照微软 TypeScript 移植 Go、Cloudflare 再移植 Rust 的三种选择。"
 date: 2026-12-11T02:16:22.474Z
-updated: 2026-12-11T02:16:23.424Z
+updated: 2026-12-28T02:58:49.356Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "技术"

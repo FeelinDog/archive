@@ -2,7 +2,7 @@
 title: "SK海力士完成HBM4E研发并提前量产：8层32GB，单引脚超16Gbps"
 description: "SK海力士宣布完成第七代HBM4E研发并提前启动8层32GB版本量产，单引脚速率超16Gbps，能效较HBM4提升逾20%，采用1c制程与MR-MUF封装。"
 date: 2026-12-27T05:57:30.135Z
-updated: 2026-12-27T05:57:30.472Z
+updated: 2026-12-28T02:58:37.158Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "科技"

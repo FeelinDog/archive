@@ -2,7 +2,7 @@
 title: "Anthropic格密码研究不威胁后量子加密安全"
 description: "Anthropic发布基于格密码学的数学论文与Lean形式化，提出理论量子求解器。Cloudflare分析称该研究纯属理论，需数十亿量子比特且复杂度指数级，不影响ML-KEM和ML-DSA部署安全，后量子迁移继续推进。"
 date: 2026-12-02T01:31:08.159Z
-updated: 2026-12-09T06:21:22.521Z
+updated: 2026-12-28T02:59:09.330Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "技术"

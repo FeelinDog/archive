@@ -2,7 +2,7 @@
 title: "Ghost-Downloader-3：全能开源下载器"
 description: "介绍 Ghost-Downloader-3 开源下载器：支持 HTTP、BT、M3U8、DASH 等协议，深度解析 B站与 YouTube，提供浏览器嗅探、TLS 指纹伪装、aria2 兼容 RPC，跨 Windows、macOS、Linux、Android 四端运行。"
 date: 2026-11-26T07:37:17.350Z
-updated: 2026-12-09T06:21:40.526Z
+updated: 2026-12-28T02:58:54.006Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "GitHub优质项目"

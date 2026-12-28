@@ -2,7 +2,7 @@
 title: "二十篇中文稿件，为什么两种去重方案的结果完全一样？"
 description: "20篇中文样本的SimHash去重实验发现，逐次投票与按词频投票生成相同指纹并命中11对近重复。文章分析词频重复计算问题，并给出评测表应追问的三件事。"
 date: 2026-12-26T11:07:24.365Z
-updated: 2026-12-26T11:07:24.577Z
+updated: 2026-12-28T02:58:40.668Z
 author: "Anagnoraxis"
 authors: ["Anagnoraxis"]
 category: "技术"

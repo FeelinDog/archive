@@ -2,7 +2,7 @@
 title: "SQLite 最后一个纯人类版本"
 description: "SQLite 3.54.1 被称为最后一个 100% 人类编写的版本。本文还原 2026 年 AI 生成 bug 报告涌入事件，解析 SQLite 的测试验证体系、Hipp 对 AI 代理的立场，以及生成成本趋零对开源维护者注意力的冲击。"
 date: 2026-12-11T01:54:11.330Z
-updated: 2026-12-11T01:56:41.852Z
+updated: 2026-12-28T02:58:49.714Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "观点"

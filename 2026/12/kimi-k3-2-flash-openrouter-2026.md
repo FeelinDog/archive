@@ -2,7 +2,7 @@
 title: "Kimi K3.2 Flash 上线 OpenRouter：月之暗面首个 Flash 模型开放调用"
 description: "月之暗面首个 Flash 模型 Kimi K3.2 Flash 上线 OpenRouter：1M 上下文、原生图像与视频输入，输入 $0.30/百万词元、输出 $1.20/百万词元。本文梳理其规格、定价、与 K3.1 Pro 的分工及尚待开放的权重与接口。"
 date: 2026-12-26T05:14:47.426Z
-updated: 2026-12-26T05:14:47.987Z
+updated: 2026-12-28T02:58:43.379Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "AI"

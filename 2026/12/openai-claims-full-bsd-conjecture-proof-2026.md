@@ -2,7 +2,7 @@
 title: "OpenAI称已证明BSD猜想完整公式：2478页手稿上线，尚无独立验证"
 description: "OpenAI公开仓库新增8篇手稿，声称证明BSD猜想完整公式；Lean命题随附，独立验证与专家审查尚未出现。"
 date: 2026-12-27T12:00:43.120Z
-updated: 2026-12-27T12:00:44.324Z
+updated: 2026-12-28T02:58:35.010Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "科学"

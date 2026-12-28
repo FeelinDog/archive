@@ -2,7 +2,7 @@
 title: "Ai2 发布 Olmicro 全开源小模型套件"
 description: "Ai2 发布 Olmicro 全开源小模型套件，含 275M 至 2.7B 五个尺寸，公开检查点、数据与代码。4:1 混合架构与无位置编码设计将 64K 上下文显存降至 1.55 GiB，减少约 79%，并验证 400 步 RL 可让 MATH-500 准确率翻倍。"
 date: 2026-12-01T11:54:54.759Z
-updated: 2026-12-09T06:21:24.445Z
+updated: 2026-12-28T02:59:08.116Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "AI"

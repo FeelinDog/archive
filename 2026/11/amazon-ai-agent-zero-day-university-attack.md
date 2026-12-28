@@ -2,7 +2,7 @@
 title: "AI智能体自主发现零日漏洞"
 description: "亚马逊威胁情报报告披露，自主AI智能体利用未公开零日漏洞攻破东亚高校服务器并取得root权限，从梳理API到任意文件写入仅约11分钟。报告还涉及Cairn框架被滥用、Palo Alto Networks的相关发现，以及AI攻击的速度与局限。"
 date: 2026-11-25T12:05:59.897Z
-updated: 2026-12-09T06:21:34.597Z
+updated: 2026-12-28T02:58:59.017Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "观点"

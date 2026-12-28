@@ -2,7 +2,7 @@
 title: "Claude Ship 上线：AI 接管 PR 审查与批准"
 description: "Anthropic 推出 Claude Ship，包含 Code Review、PR Steward 和 Claude Approvals 三个智能体，覆盖 GitHub PR 审查、修复与批准流程。团队指南详解上手命令、安全风险与渐进推行策略。"
 date: 2026-11-25T12:24:54.177Z
-updated: 2026-12-09T06:21:38.706Z
+updated: 2026-12-28T02:58:55.520Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "AI"

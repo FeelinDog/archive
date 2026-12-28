@@ -2,7 +2,7 @@
 title: "腾讯 Hy4 Flash 上线 Fireworks AI"
 description: "腾讯开源MoE模型Hy4 Flash上线Fireworks AI，激活参数12B，支持多模态与超长上下文。其在企业问答与金融基准中媲美Claude Opus 5.5，成本却低数百倍，凸显AI行业向高性价比与场景落地转移的趋势。"
 date: 2026-11-26T08:01:32.625Z
-updated: 2026-12-09T06:21:31.750Z
+updated: 2026-12-28T02:59:01.616Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "AI"

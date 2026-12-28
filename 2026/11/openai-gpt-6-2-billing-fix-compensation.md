@@ -2,7 +2,7 @@
 title: "OpenAI修复GPT-6.2计费漏洞并推补偿"
 description: "OpenAI修复GPT-6.2系列计费系统漏洞，Astra和Sol模型额度消耗速度分别加快40%和25%，官方承诺不追溯历史差额，并向Go、Plus、Pro和Business用户发放额外重置额度。文章还分析Chat与Work模式合并趋势及AI智能体时代的定价难题。"
 date: 2026-11-27T05:14:25.313Z
-updated: 2026-12-09T06:21:43.806Z
+updated: 2026-12-28T02:58:51.086Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "AI"

@@ -2,7 +2,7 @@
 title: "AutoClip 本地优先的开源 AI 长视频切片工具"
 description: "AutoClip 是本地优先的开源 AI 视频切片工具，支持长视频与直播回放自动转录、高光识别、9:16 竖屏裁剪、字幕封面生成及多平台一键分发，可离线运行并接入 MCP 智能体，替代按分钟收费的商业 SaaS。"
 date: 2026-11-26T07:44:44.432Z
-updated: 2026-12-09T06:21:37.369Z
+updated: 2026-12-28T02:58:56.647Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "GitHub优质项目"

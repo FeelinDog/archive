@@ -2,7 +2,7 @@
 title: "蚂蚁百灵开源 Ling-3.3-flash：同等规模下智能指数升至 41"
 description: "蚂蚁百灵发布并以 MIT 许可开源 Ling-3.3-flash：560B 总参数、25B 激活、1M 词元上下文，Artificial Analysis 智能指数由 30 升至 41，企业工作流完成度 78.7%，API 输入每百万词元 2.2 元。"
 date: 2026-12-26T08:14:26.977Z
-updated: 2026-12-26T08:14:27.622Z
+updated: 2026-12-28T02:58:42.265Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "AI"

@@ -2,7 +2,7 @@
 title: "DeepSeek 开源昇腾生产级推理代码"
 description: "DeepSeek 于 12 月 1 日开源 DeepInfer 昇腾平台生产级推理代码，覆盖核心算子、通信与内存管理、推理流程与任务调度优化。官方数据显示 98.44K 输入下 P50 首字时延 277ms、输出 137.9 tps，但竞品对照绝对值更高，经济性仍需成本数据验证。"
 date: 2026-12-01T14:05:05.545Z
-updated: 2026-12-09T06:21:23.339Z
+updated: 2026-12-28T02:59:08.834Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "AI"

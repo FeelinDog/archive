@@ -2,7 +2,7 @@
 title: "JERA与硅谷巨头洽谈电厂旁建AI数据中心"
 description: "日本JERA正与Meta、Anthropic及亚马逊、微软、谷歌等洽谈，计划在东京发电厂附近直接建设AI数据中心，绕过公共电网实现就近直供。这反映AI算力需求激增下，科技巨头正将竞争延伸至能源源头。"
 date: 2026-11-28T04:21:55.107Z
-updated: 2026-12-09T06:21:41.773Z
+updated: 2026-12-28T02:58:52.926Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "商业"

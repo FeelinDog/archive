@@ -2,7 +2,7 @@
 title: "OpenAI Skydive：快的不是模型，是界面"
 description: "OpenAI Skydive 用持续流式架构取代截图循环，响应快 17 至 26 倍。本文拆解其技术基础、交互范式变化，以及安全防护缺口、桌面隐私与订阅成本问题。"
 date: 2026-12-20T02:23:03.819Z
-updated: 2026-12-20T02:23:04.589Z
+updated: 2026-12-28T02:58:47.910Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "科技"

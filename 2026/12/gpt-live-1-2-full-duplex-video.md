@@ -2,7 +2,7 @@
 title: "GPT-Live-1.2：在场是新界面，但它必须证明那一步"
 description: "GPT-Live-1.2 让 ChatGPT 语音模式能边看摄像头边说话。本文解析其前端/后端两段式架构、视频与语音跑分口径、Be My Eyes 无障碍应用、语音速度下的安全防护缺口、API 按秒计费及欧盟数据驻留与 AI 法案合规问题。"
 date: 2026-12-20T02:57:51.856Z
-updated: 2026-12-20T02:57:52.776Z
+updated: 2026-12-28T02:58:47.342Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "技术"

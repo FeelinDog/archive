@@ -2,7 +2,7 @@
 title: "Grand Theft Auto VI: The Album (Deluxe Edition)"
 description: "Grand Theft Auto VI: The Album (Deluxe Edition)现已在各大主流音乐流媒体平台上推出，其中包含Grand Theft Auto VI里的23首附加曲目，包括来自The Dare、Slayyyter、Denzel Curry、HEALTH、Power Trip、Real Dimez x Sexyy Red及其他艺术家的作品。"
 date: 2026-11-25T14:26:02.943Z
-updated: 2026-12-09T06:21:41.043Z
+updated: 2026-12-28T02:58:53.560Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "文化"

@@ -2,7 +2,7 @@
 title: "Filee：离线开源拖拽式文件转换工具"
 description: "Filee 是一款完全本地运行的开源文件转换器，支持 270 多种格式，包括 HEIC、HWP、OFD、CAD、PSD 等。通过拖拽“甜甜圈”菜单智能识别格式，基于 .NET 10 与 Avalonia UI 跨平台构建，提供命令行工具，注重隐私安全。"
 date: 2026-11-26T07:23:07.650Z
-updated: 2026-12-09T06:21:39.978Z
+updated: 2026-12-28T02:58:54.445Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "GitHub优质项目"

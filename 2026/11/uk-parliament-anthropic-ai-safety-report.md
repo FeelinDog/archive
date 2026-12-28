@@ -2,7 +2,7 @@
 title: "英国议会要求Anthropic交出未删减AI安全报告"
 description: "英国议会商业、创新和贸易委员会要求Anthropic提交未经删减的METR AI安全评估报告。报告显示其模型能力提升速度达此前1.3至3倍，但关键证据被涂黑，引发AI审计悖论与自愿监管争议。"
 date: 2026-11-29T10:59:33.731Z
-updated: 2026-12-09T06:21:30.858Z
+updated: 2026-12-28T02:59:02.227Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "AI"

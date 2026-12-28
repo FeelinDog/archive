@@ -2,7 +2,7 @@
 title: "蚂蚁 inclusionAI 开源 Ming-Image-0.2-Design 图像生成模型"
 description: "蚂蚁集团百灵团队开源图像生成模型 Ming-Image-0.2-Design，以 1095 Elo 积分登顶 Artificial Analysis 开源文生图榜。模型专注商业设计排版与文字渲染，支持 2K 分辨率与图层分解，单卡 80GB 显存可本地部署。"
 date: 2026-11-26T13:39:16.423Z
-updated: 2026-12-09T06:21:36.983Z
+updated: 2026-12-28T02:58:56.856Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "AI"

@@ -2,7 +2,7 @@
 title: "GTA6 启动动画视频资源免费无损下载"
 description: "提供GTA6游戏启动动画视频的免费无损下载链接，视频时长15秒、大小21.4MB、MP4格式，附电脑与手机下载方法，并提醒版权归Rockstar Games所有，仅限个人非商业使用。"
 date: 2026-12-02T03:12:55.283Z
-updated: 2026-12-09T06:21:20.661Z
+updated: 2026-12-28T02:59:10.440Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "文化"

@@ -2,7 +2,7 @@
 title: "亚马逊推出AI办公套件，重返办公软件市场"
 description: "亚马逊推出Quick Docs、Quick Sheets、Quick Slides三款AI办公应用，基于AWS Quick助手实现文档自动修改与表格更新。本文解读亚马逊重返办公软件市场的策略，以及企业引入AI办公工具时需注意的复核机制与权限管理。"
 date: 2026-12-01T07:52:41.751Z
-updated: 2026-12-09T06:21:25.981Z
+updated: 2026-12-28T02:59:06.627Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "AI"

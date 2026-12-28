@@ -2,7 +2,7 @@
 title: "Antigravity开放一键部署全栈应用到Google Cloud：远程智能体直达Cloud Run"
 description: "Google Antigravity Apps开放远程智能体一键部署：Cloud Run托管、Firestore数据库、Google登录自动配好，Pro/Ultra个人账号可免费托管最多10个应用。"
 date: 2026-12-27T05:57:44.398Z
-updated: 2026-12-27T05:57:44.983Z
+updated: 2026-12-28T02:58:36.725Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "AI"

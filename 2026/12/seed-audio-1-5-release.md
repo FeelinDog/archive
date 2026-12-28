@@ -2,7 +2,7 @@
 title: "Seed Audio 1.5 发布：支持视频参考与分轨"
 description: "字节跳动 Seed 发布音频模型 Seed Audio 1.5，支持视频参考生成、按指令分轨输出与 6 分钟长音频，官方称纯人声分轨可用率 96.91%，API 本周上线火山引擎。"
 date: 2026-12-01T11:19:49.586Z
-updated: 2026-12-09T06:21:25.086Z
+updated: 2026-12-28T02:59:07.361Z
 author: "杖雍皓"
 authors: ["杖雍皓"]
 category: "AI"
