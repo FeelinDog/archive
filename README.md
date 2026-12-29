@@ -2,11 +2,34 @@
 
 [拂菻 Feelin](https://feelindog.cn) 已发布文章的 Markdown 存档，每日凌晨 3 点（UTC+8）自动同步。
 
-共 171 篇。
+共 194 篇。
 
 
 ## 2026-12
 
+- 2026-12-29 [腾讯推出个人AI助手「小元」：不止聊天，还能替你订座、叫车、盯票价](2026/12/tencent-xiaoyuan-personal-ai-assistant-2026.md) · [原文](https://feelindog.cn/news/tencent-xiaoyuan-personal-ai-assistant-2026)
+- 2026-12-29 [杭州湖滨商圈轿车冲撞过马路行人：多人受伤2人较重，25岁司机被控制](2026/12/hangzhou-yanan-road-car-hits-pedestrians-2026.md) · [原文](https://feelindog.cn/news/hangzhou-yanan-road-car-hits-pedestrians-2026)
+- 2026-12-29 [站点公告：Cloudflare 服务与对象存储迁移完成，部分历史媒体数据可能丢失](2026/12/feelin-cloudflare-migration-media-notice-2026.md) · [原文](https://feelindog.cn/news/feelin-cloudflare-migration-media-notice-2026)
+- 2026-12-29 [六部门将四类贷款贴息延至2027年底，中央财政向国家融资担保基金增资100亿元](2026/12/china-extends-four-loan-interest-subsidies-end-2027.md) · [原文](https://feelindog.cn/news/china-extends-four-loan-interest-subsidies-end-2027)
+- 2026-12-29 [中国2026年航天发射99次再创新高，商业发射占三分之二，2027年预计突破100次](2026/12/china-record-99-space-launches-2026-commercial-66.md) · [原文](https://feelindog.cn/news/china-record-99-space-launches-2026-commercial-66)
+- 2026-12-29 [泽连斯基警告俄军正准备约70枚导弹袭击基础设施，称NASAMS拦截弹交付延误](2026/12/zelensky-warns-russia-preparing-70-missiles-nasams-delay-2026.md) · [原文](https://feelindog.cn/news/zelensky-warns-russia-preparing-70-missiles-nasams-delay-2026)
+- 2026-12-29 [英国首例逝者捐赠子宫移植婴儿出生：母亲天生没有子宫](2026/12/uk-first-baby-deceased-donor-womb-transplant-2026.md) · [原文](https://feelindog.cn/news/uk-first-baby-deceased-donor-womb-transplant-2026)
+- 2026-12-29 [全球近四成癌症可预防：世卫组织称烟草、感染与酒精是三大可防因素](2026/12/who-40-percent-cancer-cases-preventable-2026.md) · [原文](https://feelindog.cn/news/who-40-percent-cancer-cases-preventable-2026)
+- 2026-12-29 [减重药或能治多种成瘾：60万退伍军人研究显示GLP-1与渴求下降相关](2026/12/glp1-drugs-addiction-craving-study-2026.md) · [原文](https://feelindog.cn/news/glp1-drugs-addiction-craving-study-2026)
+- 2026-12-29 [站点公告：拂菻联系与投稿邮箱已更换](2026/12/feelin-contact-email-announcement-2026.md) · [原文](https://feelindog.cn/news/feelin-contact-email-announcement-2026)
+- 2026-12-29 [快讯：DeepSeek 下午服务异常约33分钟，现已恢复](2026/12/deepseek-service-degraded-restored-2026-12-29.md) · [原文](https://feelindog.cn/news/deepseek-service-degraded-restored-2026-12-29)
+- 2026-12-29 [拉夫罗夫拒绝与乌克兰永久停火：「我们不会同意」](2026/12/lavrov-rejects-permanent-ukraine-ceasefire-2026.md) · [原文](https://feelindog.cn/news/lavrov-rejects-permanent-ukraine-ceasefire-2026)
+- 2026-12-29 [日本执行两名死刑犯：2016年相模原19死案凶手植松圣伏法](2026/12/japan-executes-uematsu-care-home-killer-2026.md) · [原文](https://feelindog.cn/news/japan-executes-uematsu-care-home-killer-2026)
+- 2026-12-29 [特朗普称台湾是中国一部分，赖清德回应「台湾就是台湾」](2026/12/trump-taiwan-part-of-china-remarks-taipei-response-2026.md) · [原文](https://feelindog.cn/news/trump-taiwan-part-of-china-remarks-taipei-response-2026)
+- 2026-12-29 [2026 GitHub 星标榜：开发者把星投给了智能体的脚手架](2026/12/github-most-starred-2026-agent-harness-skills.md) · [原文](https://feelindog.cn/news/github-most-starred-2026-agent-harness-skills)
+- 2026-12-29 [伊朗拒绝与美国直接谈判：先解除制裁、结束海上封锁；霍尔木兹两艘油轮同日被击中](2026/12/iran-rejects-us-direct-talks-sanctions-blockade-2026.md) · [原文](https://feelindog.cn/news/iran-rejects-us-direct-talks-sanctions-blockade-2026)
+- 2026-12-29 [苏丹宣布埃塞俄比亚为「侵略国」并召回大使，边境战斗致数千人逃离](2026/12/sudan-declares-ethiopia-aggressor-state-border-2026.md) · [原文](https://feelindog.cn/news/sudan-declares-ethiopia-aggressor-state-border-2026)
+- 2026-12-29 [塞尔维亚学生运动候选人赛契奇以84.7%得票赢得总统选举，投票率仅约33%](2026/12/serbia-saicic-wins-presidency-student-movement-2026.md) · [原文](https://feelindog.cn/news/serbia-saicic-wins-presidency-student-movement-2026)
+- 2026-12-29 [加沙卫生部门称战争死亡人数达7.5万，停火一年多来仍有约1850人丧生](2026/12/gaza-death-toll-reaches-75000-health-ministry-2026.md) · [原文](https://feelindog.cn/news/gaza-death-toll-reaches-75000-health-ministry-2026)
+- 2026-12-29 [普京承认俄导弹误入芬兰领空并致歉，称系技术故障](2026/12/putin-admits-russian-missile-finland-technical-fault-2026.md) · [原文](https://feelindog.cn/news/putin-admits-russian-missile-finland-technical-fault-2026)
+- 2026-12-29 [古巴宣布与美国断绝外交关系，并要求联合国安理会召开紧急会议](2026/12/cuba-severs-diplomatic-ties-us-un-emergency-meeting-2026.md) · [原文](https://feelindog.cn/news/cuba-severs-diplomatic-ties-us-un-emergency-meeting-2026)
+- 2026-12-29 [金蝉脱壳：拂菻一上午搬完家，联系地址也换了](2026/12/feelin-golden-cicada-migration-2026.md) · [原文](https://feelindog.cn/news/feelin-golden-cicada-migration-2026)
+- 2026-12-29 [哈西娜在印孟边境被拦回：返国尝试失败，戈巴尔甘杰附近冲突至少7人死亡](2026/12/sheikh-hasina-turned-back-india-bangladesh-border-2026.md) · [原文](https://feelindog.cn/news/sheikh-hasina-turned-back-india-bangladesh-border-2026)
 - 2026-12-28 [54年之后调低等级：古巴与特立尼达和多巴哥关系小史](2026/12/cuba-trinidad-tobago-54-years-downgrade-2026.md) · [原文](https://feelindog.cn/news/cuba-trinidad-tobago-54-years-downgrade-2026)
 - 2026-12-28 [美方据报致信伊朗提议直接谈判，德黑兰尚未回应；霍尔木兹海峡四艘油轮触雷起火](2026/12/us-proposes-direct-talks-iran-hormuz-tankers-2026.md) · [原文](https://feelindog.cn/news/us-proposes-direct-talks-iran-hormuz-tankers-2026)
 - 2026-12-28 [新加坡起诉Megaspeed：涉嫌共谋非法转移576台含英伟达芯片服务器，涉案约1.62亿美元](2026/12/singapore-charges-megaspeed-nvidia-servers-2026.md) · [原文](https://feelindog.cn/news/singapore-charges-megaspeed-nvidia-servers-2026)
