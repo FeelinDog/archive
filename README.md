@@ -2,11 +2,28 @@
 
 [拂菻 Feelin](https://feelindog.cn) 已发布文章的 Markdown 存档，每日凌晨 3 点（UTC+8）自动同步。
 
-共 194 篇。
+共 211 篇。
 
 
 ## 2026-12
 
+- 2026-12-30 [SK海力士再向ASML订购65.3亿欧元DUV光刻设备，两年内分批交付至2028年底](2026/12/sk-hynix-asml-duv-equipment-6-53-billion-euros-2026.md) · [原文](https://feelindog.cn/news/sk-hynix-asml-duv-equipment-6-53-billion-euros-2026)
+- 2026-12-30 [育儿补贴已发放超6000万人次、财政拨付超1900亿元，2027年申请1月4日开放](2026/12/china-childcare-subsidy-60-million-person-times-2026.md) · [原文](https://feelindog.cn/news/china-childcare-subsidy-60-million-person-times-2026)
+- 2026-12-30 [土耳其宣布俄制S-400已离境，为重返F-35计划扫除关键障碍](2026/12/turkey-s400-systems-leave-country-f35-2026.md) · [原文](https://feelindog.cn/news/turkey-s400-systems-leave-country-f35-2026)
+- 2026-12-30 [新华社评出2026年中国体育十大新闻：足球国字号创佳绩、郑钦文中网夺冠、大连英博逆转夺中超](2026/12/xinhua-china-top-10-sports-news-2026.md) · [原文](https://feelindog.cn/news/xinhua-china-top-10-sports-news-2026)
+- 2026-12-30 [韩国情报机构称朝鲜2026年窃取创纪录70亿美元加密货币，包括币安约60亿美元一案](2026/12/north-korea-record-7-billion-crypto-theft-2026-seoul.md) · [原文](https://feelindog.cn/news/north-korea-record-7-billion-crypto-theft-2026-seoul)
+- 2026-12-30 [港股以「芯片收官周」结束2026年：两只芯片新股首日一度涨逾一倍，全年IPO募资创2010年以来新高](2026/12/hong-kong-chip-ipos-close-2026-record-fundraising.md) · [原文](https://feelindog.cn/news/hong-kong-chip-ipos-close-2026-record-fundraising)
+- 2026-12-30 [习近平将于12月31日晚7时发表二〇二七年新年贺词](2026/12/xi-jinping-2027-new-year-address-dec-31-2026.md) · [原文](https://feelindog.cn/news/xi-jinping-2027-new-year-address-dec-31-2026)
+- 2026-12-30 [千问发布 Qwen-Image-3.5：生图编辑一体化，百轮连续编辑仍保留细节](2026/12/qwen-image-3-5-release-multiturn-editing-2026.md) · [原文](https://feelindog.cn/news/qwen-image-3-5-release-multiturn-editing-2026)
+- 2026-12-30 [国资委健全央企常态化稳市机制：回购注销成长期回报安排，稳市成效挂钩考核加分](2026/12/china-sasac-central-enterprises-regular-market-stabilization-2026.md) · [原文](https://feelindog.cn/news/china-sasac-central-enterprises-regular-market-stabilization-2026)
+- 2026-12-30 [胡塞武装称沙特空袭也门穆哈死亡升至37人，也门政府否认以平民为目标](2026/12/yemen-mocha-airstrike-death-toll-37-houthis-2026.md) · [原文](https://feelindog.cn/news/yemen-mocha-airstrike-death-toll-37-houthis-2026)
+- 2026-12-30 [新年停火前夜俄军弹道导弹袭击基辅：1死5伤，克里维里赫全城停电223名矿工被困井下](2026/12/russia-ballistic-strike-kyiv-new-year-truce-miners-2026.md) · [原文](https://feelindog.cn/news/russia-ballistic-strike-kyiv-new-year-truce-miners-2026)
+- 2026-12-30 [单抗类生物药首次全国集采开标：8个品种全部采购成功，45个产品拟中选](2026/12/china-first-national-monoclonal-antibody-procurement-2026.md) · [原文](https://feelindog.cn/news/china-first-national-monoclonal-antibody-procurement-2026)
+- 2026-12-30 [2027年「两新」政策转向：燃油车、手机与六类家电退出中央补贴，新能源车首增直接新购档](2026/12/china-2027-trade-in-subsidy-nev-direct-purchase-2026.md) · [原文](https://feelindog.cn/news/china-2027-trade-in-subsidy-nev-direct-purchase-2026)
+- 2026-12-30 [谷歌披露圣诞期间入侵：攻击者窃取Gemini 4 Hydrogen与Carbon代码副本](2026/12/google-gemini-4-code-stolen-testing-environment-2026.md) · [原文](https://feelindog.cn/news/google-gemini-4-code-stolen-testing-environment-2026)
+- 2026-12-30 [信达玛仕度肽头对头胜司美格鲁肽：48周肝脂降80.3%、体重降20%，诺和诺德提醒不等于肝炎缓解](2026/12/innovent-mazdutide-glory3-beats-semaglutide-liver-fat-2026.md) · [原文](https://feelindog.cn/news/innovent-mazdutide-glory3-beats-semaglutide-liver-fat-2026)
+- 2026-12-30 [俄乌将于12月30至31日在白俄罗斯交换1400名战俘，完成近五年来最大规模换俘](2026/12/russia-ukraine-700-for-700-pow-exchange-belarus-2026.md) · [原文](https://feelindog.cn/news/russia-ukraine-700-for-700-pow-exchange-belarus-2026)
+- 2026-12-30 [安理会就美军打击古巴召开紧急会议：古特雷斯称违反国际法，华尔兹称特朗普「履行了职责」](2026/12/un-security-council-emergency-meeting-us-cuba-strike-2026.md) · [原文](https://feelindog.cn/news/un-security-council-emergency-meeting-us-cuba-strike-2026)
 - 2026-12-29 [腾讯推出个人AI助手「小元」：不止聊天，还能替你订座、叫车、盯票价](2026/12/tencent-xiaoyuan-personal-ai-assistant-2026.md) · [原文](https://feelindog.cn/news/tencent-xiaoyuan-personal-ai-assistant-2026)
 - 2026-12-29 [杭州湖滨商圈轿车冲撞过马路行人：多人受伤2人较重，25岁司机被控制](2026/12/hangzhou-yanan-road-car-hits-pedestrians-2026.md) · [原文](https://feelindog.cn/news/hangzhou-yanan-road-car-hits-pedestrians-2026)
 - 2026-12-29 [站点公告：Cloudflare 服务与对象存储迁移完成，部分历史媒体数据可能丢失](2026/12/feelin-cloudflare-migration-media-notice-2026.md) · [原文](https://feelindog.cn/news/feelin-cloudflare-migration-media-notice-2026)
