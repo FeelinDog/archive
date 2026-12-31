@@ -2,11 +2,39 @@
 
 [拂菻 Feelin](https://feelindog.cn) 已发布文章的 Markdown 存档，每日凌晨 3 点（UTC+8）自动同步。
 
-共 211 篇。
+共 239 篇。
 
 
 ## 2026-12
 
+- 2026-12-31 [卡尔森2.5比0.5胜居雷尔第十次夺得世界超快棋冠军，朱锦尔、雷挺婕包揽女子双冠](2026/12/carlsen-10th-world-blitz-title-zhu-jiner-lei-tingjie-2026.md) · [原文](https://feelindog.cn/news/carlsen-10th-world-blitz-title-zhu-jiner-lei-tingjie-2026)
+- 2026-12-31 [Snap与39名美国总检察长达成和解：支付3.5亿美元，青少年每日限用90分钟](2026/12/snap-350-million-settlement-teen-safety-90-minute-limit-2026.md) · [原文](https://feelindog.cn/news/snap-350-million-settlement-teen-safety-90-minute-limit-2026)
+- 2026-12-31 [甲骨文拟向博通借款157亿美元购买OpenAI定制芯片，再回租给OpenAI](2026/12/oracle-broadcom-15-7-billion-loan-openai-jalapeno-chips-2026.md) · [原文](https://feelindog.cn/news/oracle-broadcom-15-7-billion-loan-openai-jalapeno-chips-2026)
+- 2026-12-31 [人工智能法草案提请全国人大常委会初次审议：6章81条，分级分类监管、关键AI特别规定](2026/12/china-ai-law-draft-first-reading-npc-81-articles-2026.md) · [原文](https://feelindog.cn/news/china-ai-law-draft-first-reading-npc-81-articles-2026)
+- 2026-12-31 [俄乌新年停火生效、本周1400名战俘完成交换，俄方指控乌方违规420次](2026/12/russia-ukraine-new-year-ceasefire-1400-pow-exchange-2026.md) · [原文](https://feelindog.cn/news/russia-ukraine-new-year-ceasefire-1400-pow-exchange-2026)
+- 2026-12-31 [国家主席习近平发表二〇二七年新年贺词：2026年GDP预计约148万亿元，2027年将召开党的二十一大](2026/12/xi-jinping-2027-new-year-address-full-text-2026.md) · [原文](https://feelindog.cn/news/xi-jinping-2027-new-year-address-full-text-2026)
+- 2026-12-31 [上海新型信息基础设施方案：适时启动6G商用，2030年在轨卫星力争超3000颗](2026/12/shanghai-6g-commercial-satellites-3000-2030-plan-2026.md) · [原文](https://feelindog.cn/news/shanghai-6g-commercial-satellites-3000-2030-plan-2026)
+- 2026-12-31 [20岁骑师洛克南单年307胜破英国纪录，超越麦考伊保持24年的306胜](2026/12/billy-loughnane-307-winners-british-record-2026.md) · [原文](https://feelindog.cn/news/billy-loughnane-307-winners-british-record-2026)
+- 2026-12-31 [国家中小企业发展基金二期成立规模超400亿元，首期已投逾2900个项目逾1010亿元](2026/12/china-national-sme-development-fund-phase-two-40-billion-2026.md) · [原文](https://feelindog.cn/news/china-national-sme-development-fund-phase-two-40-billion-2026)
+- 2026-12-31 [南华大学从铀矿石提取55.27毫克高纯镭-226，为抗癌核素锕-225补上原料短板](2026/12/university-south-china-radium-226-actinium-225-2026.md) · [原文](https://feelindog.cn/news/university-south-china-radium-226-actinium-225-2026)
+- 2026-12-31 [古巴否认与美国谈判：有沟通、无结构性对话，与特朗普「极好会谈」说法相左](2026/12/cuba-denies-negotiations-with-us-trump-talks-claim-2026.md) · [原文](https://feelindog.cn/news/cuba-denies-negotiations-with-us-trump-talks-claim-2026)
+- 2026-12-31 [武汉地铁跨年夜10条线路延时运营：1、2、6号线末班车次日1时发车](2026/12/wuhan-metro-new-year-eve-extended-hours-2026.md) · [原文](https://feelindog.cn/news/wuhan-metro-new-year-eve-extended-hours-2026)
+- 2026-12-31 [法国影院2026年观影人次达1.898亿创2019年以来新高，本土电影份额40.5%](2026/12/france-cinema-admissions-189-8-million-2026.md) · [原文](https://feelindog.cn/news/france-cinema-admissions-189-8-million-2026)
+- 2026-12-31 [Anthropic称挫败与谷歌遭窃同类入侵企图，阿莫迪：领先毫无意义若模型能被偷走](2026/12/anthropic-foils-hacking-attempts-google-gemini-theft-2026.md) · [原文](https://feelindog.cn/news/anthropic-foils-hacking-attempts-google-gemini-theft-2026)
+- 2026-12-31 [西南交大研制月面磁悬浮车：载荷2.16吨悬浮12毫米，设计时速200公里](2026/12/southwest-jiaotong-lunar-maglev-car-200kmh-2026.md) · [原文](https://feelindog.cn/news/southwest-jiaotong-lunar-maglev-car-200kmh-2026)
+- 2026-12-31 [中国12月制造业PMI微升至49.5连续三月收缩，服务业重返扩张区间](2026/12/china-december-manufacturing-pmi-49-5-2026.md) · [原文](https://feelindog.cn/news/china-december-manufacturing-pmi-49-5-2026)
+- 2026-12-31 [特朗普签署法案禁止中国汽车进入美国市场至少至2042年，商务部可无限期延长](2026/12/trump-signs-ban-chinese-cars-through-2042-2026.md) · [原文](https://feelindog.cn/news/trump-signs-ban-chinese-cars-through-2042-2026)
+- 2026-12-31 [GitHub 重构内部 DNS：三套系统合并为 PowerDNS 的 Excelsior](2026/12/github-dns-rearchitecture-powerdns-excelsior-2026.md) · [原文](https://feelindog.cn/news/github-dns-rearchitecture-powerdns-excelsior-2026)
+- 2026-12-31 [bcrypt 共创者 Niels Provos：Mythos 找到的27年前 OpenBSD 漏洞，出自我手](2026/12/niels-provos-bcrypt-honeypots-ai-agents-2026.md) · [原文](https://feelindog.cn/news/niels-provos-bcrypt-honeypots-ai-agents-2026)
+- 2026-12-31 [Vercel 回应 NSA 后量子指南：混合密钥交换已默认开启](2026/12/vercel-nsa-post-quantum-response-2026.md) · [原文](https://feelindog.cn/news/vercel-nsa-post-quantum-response-2026)
+- 2026-12-31 [2026 年终回顾：世界在变局中走完这一年，拂菻与你跨进 2027](2026/12/feelin-2026-year-in-review-new-year-2027.md) · [原文](https://feelindog.cn/news/feelin-2026-year-in-review-new-year-2027)
+- 2026-12-31 [LeiBox：为你的页面，挑一箱好玩的组件](2026/12/leibox-ui-component-collection-2026.md) · [原文](https://feelindog.cn/news/leibox-ui-component-collection-2026)
+- 2026-12-31 [古特雷斯十年任期今日结束：继任者未定，联合国由看守秘书长接棒两个月](2026/12/guterres-term-ends-caretaker-secretary-general-2026.md) · [原文](https://feelindog.cn/news/guterres-term-ends-caretaker-secretary-general-2026)
+- 2026-12-31 [《纽约时报》：SpaceX工程师曾用Claude蒸馏训练Grok，马斯克称争议已解决](2026/12/spacex-claude-distillation-grok-nyt-2026.md) · [原文](https://feelindog.cn/news/spacex-claude-distillation-grok-nyt-2026)
+- 2026-12-31 [华为2026年销售收入预计首破1万亿元，2027年押注AI算力基建](2026/12/huawei-2026-revenue-over-1-trillion-yuan-2026.md) · [原文](https://feelindog.cn/news/huawei-2026-revenue-over-1-trillion-yuan-2026)
+- 2026-12-31 [美联储12月会议纪要：几乎所有官员认为2027年仍需进一步加息](2026/12/fed-december-minutes-further-rate-hikes-2026.md) · [原文](https://feelindog.cn/news/fed-december-minutes-further-rate-hikes-2026)
+- 2026-12-31 [外卖补贴「十条」落地：不得长期大额补贴，不得让商家骑手承担成本](2026/12/china-food-delivery-subsidy-rules-ten-2026.md) · [原文](https://feelindog.cn/news/china-food-delivery-subsidy-rules-ten-2026)
+- 2026-12-31 [反间谍法实施条例公布：6章46条，2027年2月1日起施行](2026/12/china-counter-espionage-law-regulations-2027.md) · [原文](https://feelindog.cn/news/china-counter-espionage-law-regulations-2027)
 - 2026-12-30 [SK海力士再向ASML订购65.3亿欧元DUV光刻设备，两年内分批交付至2028年底](2026/12/sk-hynix-asml-duv-equipment-6-53-billion-euros-2026.md) · [原文](https://feelindog.cn/news/sk-hynix-asml-duv-equipment-6-53-billion-euros-2026)
 - 2026-12-30 [育儿补贴已发放超6000万人次、财政拨付超1900亿元，2027年申请1月4日开放](2026/12/china-childcare-subsidy-60-million-person-times-2026.md) · [原文](https://feelindog.cn/news/china-childcare-subsidy-60-million-person-times-2026)
 - 2026-12-30 [土耳其宣布俄制S-400已离境，为重返F-35计划扫除关键障碍](2026/12/turkey-s400-systems-leave-country-f35-2026.md) · [原文](https://feelindog.cn/news/turkey-s400-systems-leave-country-f35-2026)
