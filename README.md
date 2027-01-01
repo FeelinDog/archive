@@ -2,8 +2,37 @@
 
 [拂菻 Feelin](https://feelindog.cn) 已发布文章的 Markdown 存档，每日凌晨 3 点（UTC+8）自动同步。
 
-共 239 篇。
+共 265 篇。
 
+
+## 2027-01
+
+- 2027-01-01 [80项临床试验荟萃分析：力量训练缓解抑郁症状略优于跑步等有氧运动](2027/01/resistance-training-depression-meta-analysis-80-trials-2027.md) · [原文](https://feelindog.cn/news/resistance-training-depression-meta-analysis-80-trials-2027)
+- 2027-01-01 [联合国驻黎巴嫩维和部队48年任务结束，约7500名维和人员开始一年期撤离](2027/01/unifil-mandate-ends-lebanon-withdrawal-2027.md) · [原文](https://feelindog.cn/news/unifil-mandate-ends-lebanon-withdrawal-2027)
+- 2027-01-01 [欧盟对俄罗斯液化天然气进口禁令全面生效，长期合同豁免终结](2027/01/eu-russian-lng-ban-takes-effect-2027.md) · [原文](https://feelindog.cn/news/eu-russian-lng-ban-takes-effect-2027)
+- 2027-01-01 [韩国2026年出口首破1万亿美元：12月出口1413亿美元同比翻倍，芯片占逾半](2027/01/south-korea-exports-1-trillion-chip-record-2026.md) · [原文](https://feelindog.cn/news/south-korea-exports-1-trillion-chip-record-2026)
+- 2027-01-01 [Grok 5开启beta测试：第三方智能指数60分，较Grok 4.7跃升25分](2027/01/grok-5-beta-artificial-analysis-60-2027.md) · [原文](https://feelindog.cn/news/grok-5-beta-artificial-analysis-60-2027)
+- 2027-01-01 [猛虎队加时37比30险胜乌鸦队锁定美联北区冠军，伯罗传球410码4次达阵](2027/01/bengals-beat-ravens-overtime-afc-north-title-burrow-2026.md) · [原文](https://feelindog.cn/news/bengals-beat-ravens-overtime-afc-north-title-burrow-2026)
+- 2027-01-01 [美国第三次退出联合国教科文组织，留下7.571亿美元未付会费](2027/01/us-withdraws-unesco-third-time-757-million-unpaid-2026.md) · [原文](https://feelindog.cn/news/us-withdraws-unesco-third-time-757-million-unpaid-2026)
+- 2027-01-01 [恒大地产被广州中院裁定破产：债权申报约1.2万亿元，货币资金仅3.8亿元](2027/01/hengda-real-estate-bankruptcy-guangzhou-court-2027.md) · [原文](https://feelindog.cn/news/hengda-real-estate-bankruptcy-guangzhou-court-2027)
+- 2027-01-01 [英国「无烟一代」法律今起生效：2009年及以后出生者终身不得被合法售予烟草](2027/01/uk-smoke-free-generation-law-tobacco-born-2009-2027.md) · [原文](https://feelindog.cn/news/uk-smoke-free-generation-law-tobacco-born-2009-2027)
+- 2027-01-01 [OpenAI桌面应用被曝关掉隐私选项仍明文上传本地代码，官方确认是6月引入的漏洞并已停用](2027/01/openai-desktop-app-uploaded-local-code-privacy-opt-out-2027.md) · [原文](https://feelindog.cn/news/openai-desktop-app-uploaded-local-code-privacy-opt-out-2027)
+- 2027-01-01 [新能源车企2026年成绩单：零跑首破百万辆，小米交付超43万台未达55万目标](2027/01/china-ev-deliveries-2026-leapmotor-xiaomi-2027.md) · [原文](https://feelindog.cn/news/china-ev-deliveries-2026-leapmotor-xiaomi-2027)
+- 2027-01-01 [医疗保障法今起施行：我国医保领域首部统领性法律，13.3亿参保人的制度上升为法律](2027/01/china-medical-security-law-effective-2027.md) · [原文](https://feelindog.cn/news/china-medical-security-law-effective-2027)
+- 2027-01-01 [美国批准第二座太空数据中心：英伟达投资的Starcloud获准部署最多8.8万颗算力卫星](2027/01/fcc-starcloud-88000-orbital-data-center-2026.md) · [原文](https://feelindog.cn/news/fcc-starcloud-88000-orbital-data-center-2026)
+- 2027-01-01 [蔡磊新年公开信：近两年没尝过饭菜味道，2027年全面拥抱「人工智能+」攻坚渐冻症](2027/01/cai-lei-new-year-letter-als-ai-2027.md) · [原文](https://feelindog.cn/news/cai-lei-new-year-letter-als-ai-2027)
+- 2027-01-01 [中国商务部：美国禁中国汽车法性质极其恶劣，将坚决采取反制措施、适时公布](2027/01/china-countermeasures-us-chinese-car-ban-2027.md) · [原文](https://feelindog.cn/news/china-countermeasures-us-chinese-car-ban-2027)
+- 2027-01-01 [《王牌对王牌》第十季今晚开播：关晓彤宋亚轩留任，沙溢岳云鹏林一加盟](2027/01/ace-vs-ace-season-10-premiere-2027.md) · [原文](https://feelindog.cn/news/ace-vs-ace-season-10-premiere-2027)
+- 2027-01-01 [长春大冬会火炬传递今日在长春、吉林两地举行，120棒火炬手双城接力](2027/01/changchun-winter-universiade-torch-relay-2027.md) · [原文](https://feelindog.cn/news/changchun-winter-universiade-torch-relay-2027)
+- 2027-01-01 [消息称英伟达将向三星电机投入9万亿韩元扩产AI封装基板，1月签约、2029年量产](2027/01/nvidia-samsung-electro-mechanics-substrate-9-trillion-won-2026.md) · [原文](https://feelindog.cn/news/nvidia-samsung-electro-mechanics-substrate-9-trillion-won-2026)
+- 2027-01-01 [特朗普称尚未决定是否恢复对伊朗大规模打击，伊朗外长警告将「果断回应」](2027/01/trump-no-decision-iran-strikes-hormuz-tankers-2026.md) · [原文](https://feelindog.cn/news/trump-no-decision-iran-strikes-hormuz-tankers-2026)
+- 2027-01-01 [国常会研究新就业群体参加社保：深入实施就业优先战略，积极稳妥推进参保](2027/01/china-state-council-new-employment-social-insurance-2026.md) · [原文](https://feelindog.cn/news/china-state-council-new-employment-social-insurance-2026)
+- 2027-01-01 [AI先证明了黎曼假设？Anthropic与OpenAI先后给出证明，数学家称方法「完全陌生」](2027/01/ai-riemann-hypothesis-proof-anthropic-openai-2026.md) · [原文](https://feelindog.cn/news/ai-riemann-hypothesis-proof-anthropic-openai-2026)
+- 2027-01-01 [国足公布28人冬训名单：U17世界杯表现出色的赵松源入选，王钰栋、韦世豪缺席](2027/01/china-national-team-winter-training-squad-28-2026.md) · [原文](https://feelindog.cn/news/china-national-team-winter-training-squad-28-2026)
+- 2027-01-01 [特朗普对精炼铜加征15%关税今日生效，2028年升至30%，伦铜一度涨9%](2027/01/trump-refined-copper-tariff-15-percent-2027.md) · [原文](https://feelindog.cn/news/trump-refined-copper-tariff-15-percent-2027)
+- 2027-01-01 [希腊今日起禁止15岁以下儿童持有社交媒体账号，欧盟首例，平台违规最高罚全球营收6%](2027/01/greece-under-15-social-media-ban-2027.md) · [原文](https://feelindog.cn/news/greece-under-15-social-media-ban-2027)
+- 2027-01-01 [新版医保药品目录今日实施：新增107种、51种为1类创新药，34种调出](2027/01/china-medical-insurance-drug-catalog-107-new-drugs-2027.md) · [原文](https://feelindog.cn/news/china-medical-insurance-drug-catalog-107-new-drugs-2027)
+- 2027-01-01 [「金融三法」同日表决通过：金融法定位为体系中的「1」，2027年4月1日起施行](2027/01/china-financial-law-three-laws-adopted-2026.md) · [原文](https://feelindog.cn/news/china-financial-law-three-laws-adopted-2026)
 
 ## 2026-12
 
